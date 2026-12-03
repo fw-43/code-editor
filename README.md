@@ -59,8 +59,13 @@ FinderDialog (JDialog, owned by EditorFrame, created on demand)
 ```
 
 ## Run on Local
+**Build**
 ```bash
 ./gradlew spotlessApply clean build installDist
+```
+**Run**
+```
+./gradlew run
 ## requires custom bash script
 code N-project-name
 ```

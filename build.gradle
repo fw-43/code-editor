@@ -22,7 +22,7 @@ java {
 }
 
 application {
-  mainClass = 'com.fw.codeeditor.editor.Main'
+  mainClass = 'com.fw.codeeditor.editor.CodeEditor'
 }
 
 tasks.named('test') {
